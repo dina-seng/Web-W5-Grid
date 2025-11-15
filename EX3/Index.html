@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exercise 2</title>
+    <style>
+      .container {
+        margin: 25px;
+      }
+
+      .cards {
+        width: 100%;
+        display: grid;
+        grid-gap: 10px;
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto;
+        margin: 25px;
+        padding: 25px;
+      }
+
+      .card-1,
+      .card-2,
+      .card-3,
+      .card-4,
+      .card-5,
+      .card-6,
+      .card-7,
+      .card-8 {
+        background: white;
+        border: 1px solid black;
+        border-radius: 15px;
+        padding: 10px;
+        display: flex;
+        flex-direction: column;
+      }
+
+      h1 {
+        background: brown;
+        color: white;
+        text-align: center;
+        padding: 10px;
+        border-radius: 10px;
+      }
+
+      h2 {
+        font-weight: bold;
+        margin: 10px 0;
+      }
+
+      p {
+        font-size: 18px;
+        margin: 10px 0;
+      }
+
+      button {
+        border: 1px solid black;
+        border-radius: 8px;
+        padding: 10px 20px;
+        margin-top: 10px;
+        align-self: flex-start;
+      }
+
+      @media (min-width: 601px) {
+        .cards {
+          grid-template-columns: repeat(2, 1fr);
+        }
+
+        .card-1 {
+          grid-column: span 2;
+        }
+
+        .card-6 {
+          grid-column: span 2;
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .cards {
+          grid-template-columns: repeat(3, 1fr);
+        }
+
+        .card-1 {
+          grid-column: span 2;
+        }
+
+        .card-6 {
+          grid-column: span 2;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="cards">
+        <div class="card-1">
+          <h1>300 x 200</h1>
+          <h2>Card-Title</h2>
+          <p>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Fuga cum
+            labore libero, earum aliquid delectus commodi officia aspernatur
+            praesentium non enim nesciunt! Enim blanditiis suscipit quod vero
+            eius, cum aut.
+          </p>
+          <button>Clicked</button>
+        </div>
+        <div class="card-2">
+          <h1>300 x 200</h1>
+          <h2>Card-Title</h2>
+          <p>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Fuga cum
+            labore libero, earum aliquid delectus commodi officia aspernatur
+            praesentium non enim nesciunt! Enim blanditiis suscipit quod vero
+            eius, cum aut.
+          </p>
+          <button>Clicked</button>
+        </div>
+        <div class="card-3">
+          <h1>300 x 200</h1>
+          <h2>Card-Title</h2>
+          <p>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Fuga cum
+            labore libero, earum aliquid delectus commodi officia aspernatur
+            praesentium non enim nesciunt! Enim blanditiis suscipit quod vero
+            eius, cum aut.
+          </p>
+          <button>Clicked</button>
+        </div>
+        <div class="card-4">
+          <h1>300 x 200</h1>
+          <h2>Card-Title</h2>
+          <p>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Fuga cum
+            labore libero, earum aliquid delectus commodi officia aspernatur
+            praesentium non enim nesciunt! Enim blanditiis suscipit quod vero
+            eius, cum aut.
+          </p>
+          <button>Clicked</button>
+        </div>
+        <div class="card-5">
+          <h1>300 x 200</h1>
+          <h2>Card-Title</h2>
+          <p>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Fuga cum
+            labore libero, earum aliquid delectus commodi officia aspernatur
+            praesentium non enim nesciunt! Enim blanditiis suscipit quod vero
+            eius, cum aut.
+          </p>
+          <button>Clicked</button>
+        </div>
+        <div class="card-6">
+          <h1>300 x 200</h1>
+          <h2>Card-Title</h2>
+          <p>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Fuga cum
+            labore libero, earum aliquid delectus commodi officia aspernatur
+            praesentium non enim nesciunt! Enim blanditiis suscipit quod vero
+            eius, cum aut.
+          </p>
+          <button>Clicked</button>
+        </div>
+        <div class="card-7">
+          <h1>300 x 200</h1>
+          <h2>Card-Title</h2>
+          <p>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Fuga cum
+            labore libero, earum aliquid delectus commodi officia aspernatur
+            praesentium non enim nesciunt! Enim blanditiis suscipit quod vero
+            eius, cum aut.
+          </p>
+          <button>Clicked</button>
+        </div>
+        <div class="card-8">
+          <h1>300 x 200</h1>
+          <h2>Card-Title</h2>
+          <p>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Fuga cum
+            labore libero, earum aliquid delectus commodi officia aspernatur
+            praesentium non enim nesciunt! Enim blanditiis suscipit quod vero
+            eius, cum aut.
+          </p>
+          <button>Clicked</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
